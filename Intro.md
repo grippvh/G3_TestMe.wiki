@@ -12,5 +12,7 @@ Some information
 ## Our Kanban (Project board)
 
 We started with a 'basic Kanban' template, added a column 'testing' and renamed 'done' into 'approved'.
-### Online version
-link to our website - 
+
+**Online version**
+
+`link to our website - `
