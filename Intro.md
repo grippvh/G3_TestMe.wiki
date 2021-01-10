@@ -3,8 +3,8 @@
 Some information
 ## Roles within the team
 
-[Yurii Voronenko](https://github.com/Zazimsky) - 1 role<br />
-[Vladyslava Burtnyk](https://github.com/limeeeeen)<br />
-[Andrii Shkabrii](https://github.com/hotabu4)<br />
-[Ivan Khomich](https://github.com/grippvh)<br />
-[Fatema Hamidi](https://github.com/fa217)<br />
+[Yurii Voronenko](https://github.com/Zazimsky) -  Starting Structure (HTML)<br />
+[Vladyslava Burtnyk](https://github.com/limeeeeen) - coordinating wiki (Kanban, Branches, Contribution Guidelines and GitHub Hosting)<br />
+[Andrii Shkabrii](https://github.com/hotabu4) - Starting Layout (CSS changes)<br />
+[Ivan Khomich](https://github.com/grippvh) - coordinating changes (e.g. Kanban, who reviews next pull)<br />
+[Fatema Hamidi](https://github.com/fa217) - talesman<br />
