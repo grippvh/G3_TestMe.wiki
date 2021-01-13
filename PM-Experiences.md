@@ -4,7 +4,6 @@
 > * handling documentation via GitHub,
 > *  implementing the actual changes for the website
 
-Answers:
 
 > * As a team, we have never encountered problems with the distribution of responsibilities. A clear distribution of roles occurs quickly enough. As a result, our project is managed simply and efficiently.
 > * There were no people among us who knew how to work with Git. It was a really new and interesting experience for us. In a fairly short time, we were able to understand the working aspects of this platform and over time we became much more efficient to work on it.
