@@ -18,4 +18,4 @@ We chose a 'basic Kanban' template.
 
 **Online version**
 
-`link to our website - `
+`link to our website - `[https://grippvh.github.io/G3_TestMe/index.html](https://grippvh.github.io/G3_TestMe/index.html)
