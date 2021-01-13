@@ -15,9 +15,11 @@ YV:
 ***
 > When was managing issues and changes a support and when was it a barrier?
 
-my answer
+For the most part, managing issues and changes was a suppor, because the entire team could work independently and do their part.
+But on the other hand, the most difficult thing was the distribution of these tasks.
 
 ***
 > Did you feel your team benefited from the GitHub setup (project wiki, issues definition, Kanban)? Why or why not?
 
-my answer
+We certainly benefited from working with github, as we will continue to deal with it in the future, working in real projects.
+And of course, it is very convenient when you can assign responsibilities and monitor their implementation in kanban. And add new ones as the project progresses.
